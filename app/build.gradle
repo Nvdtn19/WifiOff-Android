@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.Huy.wifioff'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.Huy.wifioff"
+        minSdk 26 // Android 8.0 Oreo
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
